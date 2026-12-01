@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: teaguard-ai-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://your-app.vercel.app
+      - key: TORCH_THREADS
+        value: "2"

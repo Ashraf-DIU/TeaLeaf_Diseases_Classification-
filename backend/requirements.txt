@@ -1,0 +1,10 @@
+# PyTorch is installed separately from the CPU index (see Dockerfile / README):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+pillow>=10.2
+numpy>=1.26
+timm>=1.0
+scipy>=1.11
